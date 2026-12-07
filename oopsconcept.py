@@ -46,3 +46,34 @@ print(tarzan)
 print(tarzan.name)
 
 
+
+
+class Car:
+    def __init__(self, model, brand, fuel_type, price):
+        self.model = model
+        self.brand = brand
+        self.fuel_type = fuel_type
+        self.price = price
+
+    # Method 1: Display car details
+    def display_details(self):
+        print("Model:", self.model)
+        print("Brand:", self.brand)
+        print("Fuel Type:", self.fuel_type)
+        print("Price:", self.price)
+
+    # Method 2: Calculate discounted price
+    def calculate_discount(self, discount):
+        final_price = self.price - (self.price * discount / 100)
+        print("Price after discount:", final_price)
+
+
+# Creating an object
+car1 = Car("Fortuner", "Toyota", "Diesel", 4000000)
+
+# Calling methods
+car1.display_details()
+car1.calculate_discount(10)
+
+
+
