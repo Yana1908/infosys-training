@@ -62,18 +62,31 @@ class Car:
         print("Fuel Type:", self.fuel_type)
         print("Price:", self.price)
 
-    # Method 2: Calculate discounted price
     def calculate_discount(self, discount):
         final_price = self.price - (self.price * discount / 100)
         print("Price after discount:", final_price)
 
 
-# Creating an object
+
 car1 = Car("Fortuner", "Toyota", "Diesel", 4000000)
 
 # Calling methods
 car1.display_details()
 car1.calculate_discount(10)
+
+
+#Inhertance 
+class flyer:
+    def fly(self):
+        print("flying")
+class Swimmer:
+    def swim(self):
+        print("Swimming")
+class Duck(Flyer,Swimmer):
+    pass
+d=Duck()
+d.fly()
+d.swim()                
 
 
 
