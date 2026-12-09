@@ -135,7 +135,7 @@ import ssl
 from email.message import EmailMessage
 
 sender_email = "yanamidha1@gmail.com"
-receiver_email = "ayushsharma9576@gmail.com"
+receiver_email = "ayushisharma9576@gmail.com"
 password = "vcuv zztm soin cxie"
 
 # Create Email
