@@ -25,3 +25,13 @@ txt="price is $100 and $1000"
 pattern = r"\$\d+"
 result=re.findall(pattern,txt)
 print(result)    
+
+
+import re
+patttern=r"^[a-zA-z0-9_.+-]]+@[a-zA-z0-9-]+\[a-zA-z0-9-.]+$"
+text="ironman@starkindustries.com"
+match=re.match(pattern,text)
+print(f"Input:{text}\nValid Email:[bool(match)]")
+text="ironman#atarkindustries.com"
+match=re.match(pattern,text)
+print(f"Input:[text] \nValid Email:[bool(match)]")
